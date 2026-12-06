@@ -14,7 +14,7 @@ tools=[get_student_average,get_all_students]
 
 #start conversation
 response=client.models.generate_content(
-    model="gemini-3.6-flash",contents="What is Isaacs average score and display all students?",config=types.GenerateContentConfig(tools=tools)
+    model="gemini-3.6-flash",contents="How did Mary perform in Mathematics?",config=types.GenerateContentConfig(tools=tools)
 )
 
 print(response.text)
